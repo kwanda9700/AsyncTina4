@@ -1,0 +1,25 @@
+{% extends "base.twig" %}
+
+
+{% block content %}
+	<div>
+		<h2>Your Input:
+			{{entries}}
+			entries
+		</h2>
+		{# {% for i in 1..entries %}
+					<h6>Response for entry
+						{{i}}:
+						{{compDetails[i]}}</h6>
+		
+				{% endfor %} #}
+
+
+		{# <h6>{{message}}</h6> #}
+	</div>
+	{# <div>
+																																{% for key,value in array_path %}
+																																	Response : {{ value }}
+																																{% endfor %}
+																															</div> #}
+{% endblock %}

@@ -1264,6 +1264,55 @@
             "install-path": "../tina4stack/tina4php-env"
         },
         {
+            "name": "tina4stack/tina4php-mysql",
+            "version": "v2.0.4",
+            "version_normalized": "2.0.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tina4stack/tina4php-mysql.git",
+                "reference": "33a2360c2e1bec99a1cd5ca1ca1d66805ec3d485"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tina4stack/tina4php-mysql/zipball/33a2360c2e1bec99a1cd5ca1ca1d66805ec3d485",
+                "reference": "33a2360c2e1bec99a1cd5ca1ca1d66805ec3d485",
+                "shasum": ""
+            },
+            "require": {
+                "ext-mysqli": "*",
+                "tina4stack/tina4php-database": "^2.0"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3.2",
+                "overtrue/phplint": "^2.0",
+                "phpunit/phpunit": "^9",
+                "roave/security-advisories": "dev-latest"
+            },
+            "time": "2022-12-22T07:21:40+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Tina4\\": [
+                        "Tina4/"
+                    ]
+                },
+                "classmap": [
+                    "Tina4/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Tina4 PHP MySQL Database Driver",
+            "support": {
+                "issues": "https://github.com/tina4stack/tina4php-mysql/issues",
+                "source": "https://github.com/tina4stack/tina4php-mysql/tree/v2.0.4"
+            },
+            "install-path": "../tina4stack/tina4php-mysql"
+        },
+        {
             "name": "tina4stack/tina4php-orm",
             "version": "v2.0.10",
             "version_normalized": "2.0.10.0",

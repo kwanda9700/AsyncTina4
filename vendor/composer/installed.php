@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => '__root__',
-        'pretty_version' => '1.0.0+no-version-set',
-        'version' => '1.0.0.0',
-        'reference' => NULL,
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => '65b6714b9a4e879b6327ff95a611ab2e15220c92',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         '__root__' => array(
-            'pretty_version' => '1.0.0+no-version-set',
-            'version' => '1.0.0.0',
-            'reference' => NULL,
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => '65b6714b9a4e879b6327ff95a611ab2e15220c92',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -187,6 +187,15 @@
             'reference' => 'c04d5d1c8206db8a69ad67cc77ef1bf2dd340e35',
             'type' => 'library',
             'install_path' => __DIR__ . '/../tina4stack/tina4php-env',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'tina4stack/tina4php-mysql' => array(
+            'pretty_version' => 'v2.0.4',
+            'version' => '2.0.4.0',
+            'reference' => '33a2360c2e1bec99a1cd5ca1ca1d66805ec3d485',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../tina4stack/tina4php-mysql',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
