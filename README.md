@@ -14,7 +14,7 @@ AsyncTina4 is a lightweight asynchronous PHP server framework designed for build
 ```bash
 git clone https://github.com/kwanda9700/AsyncTina4.git
 cd AsyncTina4
-composer install
+composer install```
 
 ## Usage
 
