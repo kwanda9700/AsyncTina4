@@ -53,13 +53,13 @@ class MyCustomHandler extends \AsyncTina4\EventHandler {
 
 Troubleshooting
 
-    Ensure PHP has the necessary extensions enabled (e.g., sockets, pcntl).
+* Ensure PHP has the necessary extensions enabled (e.g., sockets, pcntl).
 
-    Run the server with appropriate permissions.
+* Run the server with appropriate permissions.
 
-    Check logs (if implemented) for errors.
+* Check logs (if implemented) for errors.
 
-Running Tests
+## Running Tests
 
 Run PHPUnit tests with:
 
@@ -67,4 +67,7 @@ Run PHPUnit tests with:
 vendor/bin/phpunit
 ```
 
+## Contributing
+
+Contributions are welcome! Please submit pull requests or open issues.
 
