@@ -20,4 +20,12 @@ composer install
 ## Usage
 
 Start the server with:
+```bash
 php async-tina.php
+```
+
+You can configure server settings inside async-tina.php or extend functionality by adding your own event handlers in the src/ directory.
+
+## Examples
+
+Here’s a basic example of starting the server programmatically:
