@@ -51,7 +51,7 @@ class MyCustomHandler extends \AsyncTina4\EventHandler {
 }
 ```
 
-Troubleshooting
+## Troubleshooting
 
 * Ensure PHP has the necessary extensions enabled (e.g., sockets, pcntl).
 
