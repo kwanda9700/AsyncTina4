@@ -29,3 +29,42 @@ You can configure server settings inside async-tina.php or extend functionality 
 ## Examples
 
 Here’s a basic example of starting the server programmatically:
+
+```
+require 'vendor/autoload.php';
+
+use AsyncTina4\Server;
+
+$server = new Server();
+$server->start();
+```
+
+Extending AsyncTina4
+
+You can add custom event listeners by extending the core classes in src/. For example:
+
+```
+class MyCustomHandler extends \AsyncTina4\EventHandler {
+    public function onConnect($connection) {
+        // Your code here
+    }
+}
+```
+
+Troubleshooting
+
+    Ensure PHP has the necessary extensions enabled (e.g., sockets, pcntl).
+
+    Run the server with appropriate permissions.
+
+    Check logs (if implemented) for errors.
+
+Running Tests
+
+Run PHPUnit tests with:
+
+```bash
+vendor/bin/phpunit
+```
+
+
